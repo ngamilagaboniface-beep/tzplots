@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Plots - Tanzania Plots Company Limited</title>
+    <link rel="stylesheet" href="public/styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <h1>Tanzania Plots</h1>
+                    <p>Company Limited</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listings.html" class="active">Browse Plots</a></li>
+                    <li><a href="sell.html">Sell Your Land</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="language-toggle">
+                    <button onclick="toggleLanguage()">EN/SW</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Browse Available Plots</h1>
+            <p>Find your perfect land investment across Tanzania</p>
+        </div>
+    </section>
+
+    <section class="filters">
+        <div class="container">
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <label for="location">Location</label>
+                    <select id="location">
+                        <option value="">All Locations</option>
+                        <option value="dar-es-salaam">Dar es Salaam</option>
+                        <option value="zanzibar">Zanzibar</option>
+                        <option value="arusha">Arusha</option>
+                        <option value="dodoma">Dodoma</option>
+                        <option value="mwanza">Mwanza</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price">Price Range</label>
+                    <select id="price">
+                        <option value="">Any Price</option>
+                        <option value="0-20m">Under TZS 20M</option>
+                        <option value="20m-50m">TZS 20M - 50M</option>
+                        <option value="50m-100m">TZS 50M - 100M</option>
+                        <option value="100m-200m">TZS 100M - 200M</option>
+                        <option value="200m">Above TZS 200M</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="size">Size</label>
+                    <select id="size">
+                        <option value="">Any Size</option>
+                        <option value="0-500">Under 500 sqm</option>
+                        <option value="500-1000">500 - 1000 sqm</option>
+                        <option value="1000-2000">1000 - 2000 sqm</option>
+                        <option value="2000">Above 2000 sqm</option>
+                    </select>
+                </div>
+                <button class="btn-primary" id="apply-filters">Apply Filters</button>
+                <button class="btn-secondary" id="reset-filters">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="listings">
+        <div class="container">
+            <div class="listings-grid" id="listings-grid">
+                <!-- Listings will be populated here by JavaScript -->
+            </div>
+            <div class="text-center" id="no-results" style="display: none;">
+                <p>No plots match your current filters. Try adjusting your search criteria.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Tanzania Plots Company Limited</h3>
+                    <p>Mbezi Luis, Goba Rd, Dar es Salaam</p>
+                    <p>Plus Code: 64VG+4P Dar es Salaam</p>
+                    <p>Phone: 0658 200 422</p>
+                    <p>Business Hours: 8:00 AM - 5:00 PM</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Browse Plots</a></li>
+                        <li><a href="sell.html">Sell Your Land</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tanzania Plots Company Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="public/scripts/main.js"></script>
+    <script src="public/scripts/listings.js"></script>
+</body>
+</html>
